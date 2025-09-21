@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exam System Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Exam System - HTTP Methods Demo</h1>
+
+  <section>
+    <h2>Student Mark Processing</h2>
+    <input id="markId" placeholder="ID">
+    <input id="markName" placeholder="Name">
+    <input id="markSubject" placeholder="Subject">
+    <input id="markScore" placeholder="Mark">
+    <button onclick="addMark()">Add Mark (POST)</button>
+    <button onclick="getMarks()">Get Marks (GET)</button>
+    <div id="marksList"></div>
+  </section>
+
+  <section>
+    <h2>Seating Arrangement</h2>
+    <input id="seatId" placeholder="Seat ID">
+    <input id="seatStudent" placeholder="Student Name">
+    <button onclick="addSeat()">Add Seat (POST)</button>
+    <button onclick="getSeating()">Get Seating (GET)</button>
+    <div id="seatingList"></div>
+  </section>
+
+  <section>
+    <h2>Invigilation Duty</h2>
+    <input id="dutyId" placeholder="Duty ID">
+    <input id="dutyTeacher" placeholder="Teacher Name">
+    <button onclick="addDuty()">Add Duty (POST)</button>
+    <button onclick="getDuties()">Get Duties (GET)</button>
+    <div id="dutyList"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
